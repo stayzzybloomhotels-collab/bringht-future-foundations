@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Education Support | Bright Future Foundation</title>
+  <meta name="description" content="Learn about Bright Future Foundation's Education Support program: school supplies, scholarships, digital learning labs, and child reading circles.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bright Future Foundation">
+  <meta property="og:title" content="Education Support | Bright Future Foundation">
+  <meta property="og:description" content="Learn about Bright Future Foundation's Education Support program: school supplies, scholarships, digital learning labs, and child reading circles.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: '#123B2A',
+            emerald: '#21865B',
+            gold: '#D6A84F',
+            ivory: '#F8F7F1',
+            char: '#202923'
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="programs" data-page-id="education">
+  <div id="progress" aria-hidden="true"></div>
+  <a class="sr-skip" href="#main">Skip to content</a>
+
+  <div class="announce">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 wrap-ann flex items-center justify-between gap-4 py-2">
+      <p class="!mb-0 text-xs sm:text-sm">
+        <span class="font-semibold text-gold">Together We Can Build a Brighter Tomorrow.</span>
+        <span class="hidden md:inline"> &mdash; Explore our demo community drives on the</span>
+        <a class="underline hover:text-gold ml-1" href="events.html">Events page</a>.
+      </p>
+      <div class="hidden sm:block" data-social-row data-size="sm"></div>
+      <button id="annClose" class="shrink-0 p-1 rounded hover:bg-white/10" aria-label="Dismiss announcement">
+        <i data-lucide="x" class="h-4 w-4" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 flex items-center justify-between py-3 gap-4">
+      <a href="index.html" class="flex items-center gap-3 font-['Young_Serif'] text-lg sm:text-xl text-forest shrink-0">
+        <img src="assets/logo/logo.svg" alt="Bright Future Foundation logo" width="44" height="44" class="shrink-0">
+        <span class="leading-tight">
+          Bright Future Foundation
+          <span class="block font-['Figtree'] text-[11px] font-semibold tracking-wide text-emerald uppercase">Together for Tomorrow</span>
+        </span>
+      </a>
+
+      <nav aria-label="Main" class="hidden items-center gap-5 xl:gap-6 lg:flex">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <div class="dd">
+          <button class="nav-link" data-nav="about" aria-expanded="false" aria-haspopup="true" aria-controls="dd-about">
+            About <i data-lucide="chevron-down" class="h-4 w-4" aria-hidden="true"></i>
+          </button>
+          <div class="dd-menu" id="dd-about">
+            <a href="about.html">About Us</a>
+            <a href="our-story.html">Our Story</a>
+            <a href="our-team.html">Our Team</a>
+            <a href="impact.html">Our Impact</a>
+          </div>
+        </div>
+        <div class="dd">
+          <button class="nav-link" data-nav="programs" aria-expanded="false" aria-haspopup="true" aria-controls="dd-prog">
+            Programs <i data-lucide="chevron-down" class="h-4 w-4" aria-hidden="true"></i>
+          </button>
+          <div class="dd-menu" id="dd-prog">
+            <a href="programs.html" class="font-semibold">All Programs</a>
+            <a href="education.html">Education Support</a>
+            <a href="healthcare.html">Healthcare Initiatives</a>
+            <a href="women-empowerment.html">Women Empowerment</a>
+            <a href="environment.html">Environment Protection</a>
+            <a href="program-details.html#food">Food &amp; Nutrition Support</a>
+            <a href="program-details.html#skills">Skill Development</a>
+            <a href="program-details.html#child-welfare">Child Welfare</a>
+            <a href="program-details.html#community">Community Development</a>
+          </div>
+        </div>
+        <a class="nav-link" data-nav="gallery" href="gallery.html">Gallery</a>
+        <a class="nav-link" data-nav="events" href="events.html">Events</a>
+        <a class="nav-link" data-nav="blog" href="blog.html">Blog</a>
+        <a class="nav-link" data-nav="volunteer" href="volunteer.html">Volunteer</a>
+        <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+        <a class="btn btn-gold !py-2 !px-5 text-sm shrink-0" href="donate.html">Donate Now</a>
+      </nav>
+
+      <button id="navToggle" class="rounded-xl border border-[color:var(--line)] p-2.5 lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <i data-lucide="menu" class="h-5 w-5" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <nav id="mobileMenu" class="mobile-menu lg:!hidden" aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <details>
+        <summary>About</summary>
+        <a href="about.html">About Us</a>
+        <a href="our-story.html">Our Story</a>
+        <a href="our-team.html">Our Team</a>
+        <a href="impact.html">Our Impact</a>
+      </details>
+      <details>
+        <summary>Programs</summary>
+        <a href="programs.html" class="font-semibold">All Programs</a>
+        <a href="education.html">Education Support</a>
+        <a href="healthcare.html">Healthcare Initiatives</a>
+        <a href="women-empowerment.html">Women Empowerment</a>
+        <a href="environment.html">Environment Protection</a>
+        <a href="program-details.html#food">Food &amp; Nutrition Support</a>
+        <a href="program-details.html#skills">Skill Development</a>
+        <a href="program-details.html#child-welfare">Child Welfare</a>
+        <a href="program-details.html#community">Community Development</a>
+      </details>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="blog.html">Blog</a>
+      <a href="volunteer.html">Volunteer</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn-gold mt-4 !border-0 w-full" href="donate.html">Donate Now</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="on-dark relative overflow-hidden bg-forest text-white">
+      <div class="sun -right-20 -top-28 h-96 w-96" aria-hidden="true"></div>
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 relative grid items-center gap-10 py-16 sm:py-24 lg:grid-cols-12">
+        <div class="rise lg:col-span-7">
+          <span class="tag !bg-white/15 !text-gold mb-3">Education Support Program</span>
+          <h1>Opening doors through joyful, accessible learning.</h1>
+          <p class="max-w-xl text-lg text-white/85">From first storybooks and school backpacks to scholarship mentorship and youth computer labs, we stand beside students at every stage of their journey.</p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a class="btn btn-gold" href="volunteer.html">Volunteer as a Mentor</a>
+            <a class="btn btn-light" href="donate.html">Support Education (Demo)</a>
+          </div>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="arch border-4 border-white/15 shadow-2xl">
+            <img class="pimg aspect-[4/3]" src="assets/images/programs/education.jpg" alt="Teacher guiding smiling students at a desk">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Educational Initiatives -->
+    <section class="relative py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="reveal max-w-2xl mb-12">
+          <span class="tag tag-emerald mb-2">Key Pillars</span>
+          <h2>What Our Education Support Covers</h2>
+          <p class="text-lg text-char/75 mb-0">Four practical pathways that keep children curious, supported, and thriving in school.</p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2">
+          <div class="card reveal p-8">
+            <div class="icon-bubble mb-4"><i data-lucide="backpack" class="h-5 w-5" aria-hidden="true"></i></div>
+            <h3>School Supplies &amp; Learning Kits</h3>
+            <p class="text-char/80 mb-0">Every academic term, partner schools and families receive thoughtfully packed kits containing sturdy backpacks, notebooks, geometry sets, solar reading lamps, and bilingual storybooks so cost never keeps a child out of class.</p>
+          </div>
+          <div class="card reveal p-8" data-d="0.06">
+            <div class="icon-bubble mb-4"><i data-lucide="graduation-cap" class="h-5 w-5" aria-hidden="true"></i></div>
+            <h3>Scholarships &amp; Exam Mentorship</h3>
+            <p class="text-char/80 mb-0">Our demo scholarship track supports bright students from low-income households with annual tuition micro-grants, exam fee coverage, and regular one-on-one mentoring from volunteer educators.</p>
+          </div>
+          <div class="card reveal p-8">
+            <div class="icon-bubble mb-4"><i data-lucide="laptop" class="h-5 w-5" aria-hidden="true"></i></div>
+            <h3>Digital Learning &amp; Youth Labs</h3>
+            <p class="text-char/80 mb-0">Neighborhood digital hubs introduce middle- and high-school learners to safe internet research, typing, spreadsheet fundamentals, and introductory coding projects on shared community laptops.</p>
+          </div>
+          <div class="card reveal p-8" data-d="0.06">
+            <div class="icon-bubble mb-4"><i data-lucide="book-open-check" class="h-5 w-5" aria-hidden="true"></i></div>
+            <h3>Child Education &amp; Reading Circles</h3>
+            <p class="text-char/80 mb-0">After-school study corners pair young learners with patient tutors for foundational reading, numeracy games, science experiments, and creative arts in warm, encouraging groups.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Illustrative Education Impact -->
+    <section class="on-dark bg-forest py-16 text-white">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 grid gap-8 sm:grid-cols-3 text-center">
+        <div class="reveal">
+          <b class="block font-['Young_Serif'] text-5xl text-gold font-normal" data-count="4850" data-suffix="+">0</b>
+          <span class="text-white/85 text-sm mt-1 block">Students Supported (Demo)</span>
+        </div>
+        <div class="reveal" data-d="0.08">
+          <b class="block font-['Young_Serif'] text-5xl text-gold font-normal" data-count="14">0</b>
+          <span class="text-white/85 text-sm mt-1 block">Community Reading Hubs (Demo)</span>
+        </div>
+        <div class="reveal" data-d="0.16">
+          <b class="block font-['Young_Serif'] text-5xl text-gold font-normal" data-count="320" data-suffix="+">0</b>
+          <span class="text-white/85 text-sm mt-1 block">Volunteer Tutors &amp; Mentors (Demo)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Gallery -->
+    <section class="relative py-20 sm:py-24 bg-white">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="reveal mb-10 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <span class="tag mb-2">Education Gallery</span>
+            <h2>Inside Our Learning Spaces</h2>
+          </div>
+          <a class="btn btn-line" href="gallery.html">View All Photos</a>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3">
+          <figure class="card overflow-hidden reveal">
+            <img class="pimg !rounded-none aspect-[4/3]" loading="lazy" src="assets/images/hero/hero-main.jpg" alt="Children reading together around a classroom table">
+            <figcaption class="p-4 text-sm text-char/80">Morning reading circle with picture books and notebooks (demo scene).</figcaption>
+          </figure>
+          <figure class="card overflow-hidden reveal" data-d="0.06">
+            <img class="pimg !rounded-none aspect-[4/3]" loading="lazy" src="assets/images/programs/education.jpg" alt="Teacher assisting students with writing exercises">
+            <figcaption class="p-4 text-sm text-char/80">Small-group tutoring helping primary learners build math confidence.</figcaption>
+          </figure>
+          <figure class="card overflow-hidden reveal" data-d="0.12">
+            <img class="pimg !rounded-none aspect-[4/3]" loading="lazy" src="assets/images/programs/skills.jpg" alt="Students practicing digital literacy on laptops">
+            <figcaption class="p-4 text-sm text-char/80">Digital learning workshop introducing high-school students to laptops.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="on-dark relative overflow-hidden bg-forest pb-8 pt-16 text-white/85">
+    <div class="sun -right-24 -top-24 h-80 w-80 opacity-50" aria-hidden="true"></div>
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 relative grid gap-10 md:grid-cols-12">
+      <div class="md:col-span-4">
+        <a href="index.html" class="mb-3 flex items-center gap-3 font-['Young_Serif'] text-2xl text-white">
+          <img src="assets/logo/logo.svg" alt="Bright Future Foundation logo" width="44" height="44">
+          <span>Bright Future Foundation</span>
+        </a>
+        <p class="text-gold font-semibold text-sm mb-2">Together We Can Build a Brighter Tomorrow.</p>
+        <p class="text-sm text-white/75 mb-5">A community-focused non-profit showcase dedicated to education, preventive healthcare, women's livelihoods, and environmental stewardship. (Demo showcase site.)</p>
+        <div data-social-row></div>
+      </div>
+
+      <div class="md:col-span-2">
+        <h3 class="text-lg mb-3">Quick Links</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="our-story.html">Our Story</a></li>
+          <li><a href="our-team.html">Our Team</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="events.html">Events &amp; Campaigns</a></li>
+          <li><a href="blog.html">Blog &amp; News</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-3">
+        <h3 class="text-lg mb-3">Our Programs</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="programs.html">All Programs</a></li>
+          <li><a href="education.html">Education Support</a></li>
+          <li><a href="healthcare.html">Healthcare Initiatives</a></li>
+          <li><a href="women-empowerment.html">Women Empowerment</a></li>
+          <li><a href="environment.html">Environment Protection</a></li>
+          <li><a href="volunteer.html">Become a Volunteer</a></li>
+          <li><a href="donate.html">Support / Donate (Demo)</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-3">
+        <h3 class="text-lg mb-3">Contact &amp; Newsletter</h3>
+        <ul class="space-y-1.5 text-sm text-white/80 mb-4">
+          <li><i data-lucide="phone" class="inline h-4 w-4 mr-1.5 text-gold" aria-hidden="true"></i>+1 (555) 014-8920 (Demo)</li>
+          <li><i data-lucide="mail" class="inline h-4 w-4 mr-1.5 text-gold" aria-hidden="true"></i>contact@brightfuture-demo.org</li>
+          <li><i data-lucide="map-pin" class="inline h-4 w-4 mr-1.5 text-gold" aria-hidden="true"></i>240 Meadowbrook Ave, Springfield (Demo)</li>
+        </ul>
+        <form data-validate novalidate data-reset-on-ok="true" aria-label="Footer Newsletter" data-ok="Demo subscription validated! No email is stored or sent on this static demo site." class="space-y-2">
+          <div class="field !mb-1">
+            <label for="footer-news-email" class="sr-only">Newsletter email address</label>
+            <input id="footer-news-email" name="email" type="email" autocomplete="off" required placeholder="Your email (demo)" data-msg="Enter a valid email address." class="!bg-white/95 !text-char !py-2.5 !px-3.5 !rounded-xl text-sm">
+            <div class="err !text-amber-200 !text-xs" aria-live="polite"></div>
+          </div>
+          <button class="btn btn-gold !py-2 !px-4 text-sm w-full" type="submit">Subscribe to Updates</button>
+          <div class="form-msg !text-xs !py-2" hidden role="status"></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 relative mt-10 border-t border-white/15 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-white/70">
+      <p class="!mb-0">&copy; 2026 Bright Future Foundation. Demo portfolio &amp; community template. Fictional figures &amp; contacts.</p>
+      <div class="flex flex-wrap gap-5">
+        <a href="faq.html">FAQ</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top">
+    <i data-lucide="arrow-up" class="h-5 w-5" aria-hidden="true"></i>
+  </button>
+
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <script src="js/social.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/counters.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
