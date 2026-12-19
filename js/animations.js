@@ -1,7 +1,21 @@
 /* Scroll reveal. Elements with .reveal fade in once; data-d sets a stagger delay in seconds. */
-(function(){
-  document.querySelectorAll('.reveal[data-d]').forEach(function(e){e.style.setProperty('--d',e.dataset.d+'s')});
-  if(!('IntersectionObserver' in window)){document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')});return}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
-  document.querySelectorAll('.reveal').forEach(function(e){io.observe(e)});
+(function () {
+  var els = document.querySelectorAll('.reveal');
+  if (!els.length) return;
+  els.forEach(function (e) {
+    if (e.dataset.d) e.style.setProperty('--d', e.dataset.d + 's');
+  });
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function (e) { e.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.06, rootMargin: '0px 0px -24px 0px' });
+  els.forEach(function (e) { io.observe(e); });
 })();
