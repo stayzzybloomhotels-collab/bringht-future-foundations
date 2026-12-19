@@ -48,6 +48,7 @@ python -m http.server 8000
 
 ## Demo-Only Integrations & Customization Notes
 
+- **Script policy:** `_headers` lets the site run its own scripts, Tailwind, and Lucide while blocking other inline scripts, including the injected Netlify badge. Update the SHA-256 hashes if you edit the inline JavaScript setup or Tailwind configuration shared by the HTML pages.
 - **Forms (Contact, Volunteer, Event RSVP, Footer Newsletter):** Client-side JavaScript validates every field and shows a demo confirmation message. No backend server is connected, so no data is transmitted or stored.
 - **Donation Page:** Marked clearly as **demo-only**. No payment processor (Stripe/Razorpay/PayPal) is connected, no real card details are collected, and actual donations are not processed.
 - **Social Links:** Configured in `js/social.js` as demo links pointing to each platform's homepage. Replace `SOCIAL` entries with verified organization profiles before launch.

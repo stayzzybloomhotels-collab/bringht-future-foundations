@@ -1,0 +1,2 @@
+/*
+  Content-Security-Policy: script-src 'self' https://cdn.tailwindcss.com https://unpkg.com 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-anFX7jLj5g7nUxij7rntiV88012wtBxXO4BS/cAaoNk='
