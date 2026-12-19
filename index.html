@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Small Acts. Big Changes. Brighter Futures. | Bright Future Foundation</title>
+    <meta name="description"
+        content="Bright Future Foundation supports education, healthcare, food security and community development across India. Volunteer, donate or join an event.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bright Future Foundation">
+    <meta property="og:title" content="Small Acts. Big Changes. Brighter Futures. | Bright Future Foundation">
+    <meta property="og:description"
+        content="Bright Future Foundation supports education, healthcare, food security and community development across India. Volunteer, donate or join an event.">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <link rel="icon" href="assets/logo/logo.svg">
+    <script>document.documentElement.classList.add('js')</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { forest: '#123B2A', emerald: '#21865B', gold: '#D6A84F', ivory: '#F8F7F1', char: '#202923' } } } }</script>
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body data-page="index">
+    <div id="progress" aria-hidden="true"></div><a class="sr-skip" href="#main">Skip to content</a>
+    <div class="announce">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8 wrap-ann flex items-center justify-between gap-4 py-2">
+            <p class="!mb-0">Demo announcement: see our Events page for upcoming campaigns. <a class="underline"
+                    href="events.html">See events</a></p>
+            <div class="hidden sm:block" data-social-row data-size="sm"></div><button id="annClose" class="shrink-0"
+                aria-label="Dismiss announcement"><i data-lucide="x" class="h-4 w-4" aria-hidden="true"></i></button>
+        </div>
+    </div>
+    <header class="site-header">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8 flex items-center justify-between py-3"><a href="index.html"
+                class="flex items-center gap-2.5 font-['Young_Serif'] text-xl text-forest"><img
+                    src="assets/logo/logo.svg" alt="" width="40" height="40">Bright Future Foundation</a>
+            <nav aria-label="Main" class="hidden items-center gap-7 lg:flex"><a class="nav-link" data-nav="about"
+                    href="about.html">About</a>
+                <div class="dd"><button class="nav-link" data-nav="programs" aria-expanded="false" aria-haspopup="true"
+                        aria-controls="dd-prog">Programs<i data-lucide="chevron-down" class="h-4 w-4"
+                            aria-hidden="true"></i></button>
+                    <div class="dd-menu" id="dd-prog"><a href="program-details.html#education">Education for
+                            Everyone</a><a href="program-details.html#child-welfare">Child Welfare</a><a
+                            href="program-details.html#healthcare">Healthcare Support</a><a
+                            href="program-details.html#women">Women Empowerment</a><a
+                            href="program-details.html#food">Food Distribution</a><a
+                            href="program-details.html#environment">Environmental Protection</a><a
+                            href="program-details.html#skills">Skill Development</a><a
+                            href="program-details.html#community">Community Development</a><a class="font-semibold"
+                            href="programs.html">All programs</a></div>
+                </div><a class="nav-link" data-nav="impact" href="impact.html">Impact</a><a class="nav-link"
+                    data-nav="gallery" href="gallery.html">Gallery</a><a class="nav-link" data-nav="blog"
+                    href="blog.html">Blog</a><a class="nav-link" data-nav="events" href="events.html">Events</a>
+                <div class="dd"><button class="nav-link" data-nav="involved" aria-expanded="false" aria-haspopup="true"
+                        aria-controls="dd-inv">Get Involved<i data-lucide="chevron-down" class="h-4 w-4"
+                            aria-hidden="true"></i></button>
+                    <div class="dd-menu" id="dd-inv"><a href="volunteer.html">Volunteer</a><a
+                            href="donate.html">Donate</a><a href="team.html">Our team</a></div>
+                </div><a class="nav-link" data-nav="contact" href="contact.html">Contact</a><a
+                    class="btn btn-gold !py-2" href="donate.html">Donate</a>
+            </nav>
+            <button id="navToggle" class="rounded-xl border border-[color:var(--line)] p-2.5 lg:hidden"
+                aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><i data-lucide="menu"
+                    class="h-5 w-5" aria-hidden="true"></i></button>
+        </div>
+        <nav id="mobileMenu" class="mobile-menu lg:!hidden" aria-label="Mobile"><a href="index.html">Home</a><a
+                href="about.html">About</a>
+            <details>
+                <summary>Programs</summary><a href="program-details.html#education">Education for Everyone</a><a
+                    href="program-details.html#child-welfare">Child Welfare</a><a
+                    href="program-details.html#healthcare">Healthcare Support</a><a
+                    href="program-details.html#women">Women Empowerment</a><a href="program-details.html#food">Food
+                    Distribution</a><a href="program-details.html#environment">Environmental Protection</a><a
+                    href="program-details.html#skills">Skill Development</a><a
+                    href="program-details.html#community">Community Development</a><a class="font-semibold"
+                    href="programs.html">All programs</a>
+            </details><a href="impact.html">Impact</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a><a
+                href="events.html">Events</a>
+            <details>
+                <summary>Get Involved</summary><a href="volunteer.html">Volunteer</a><a href="donate.html">Donate</a><a
+                    href="team.html">Our team</a>
+            </details><a href="contact.html">Contact</a><a class="btn btn-gold mt-4 !border-0" href="donate.html">Donate
+                Now</a>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="on-dark relative overflow-hidden bg-forest text-white">
+            <div class="sun -right-32 top-10 h-[34rem] w-[34rem]" aria-hidden="true"></div>
+            <div class="sun -bottom-40 -left-24 h-96 w-96 opacity-60" aria-hidden="true"></div>
+            <div
+                class="mx-auto max-w-7xl px-5 sm:px-8 relative grid items-center gap-12 py-16 sm:py-24 lg:grid-cols-12">
+                <div class="lg:col-span-7">
+                    <h1 class="rise !text-white">Small Acts.<br>Big Changes.<br><span class="text-gold">Brighter
+                            Futures.</span></h1>
+                    <p class="rise-2 max-w-xl text-lg text-white/80">Bright Future Foundation brings people together to
+                        support education, health and dignity in communities across India.</p>
+                    <div class="rise-3 mt-8 flex flex-wrap gap-3"><a class="btn btn-gold" href="programs.html">Explore
+                            Our Work</a><a class="btn btn-light" href="volunteer.html">Become a Volunteer</a><a
+                            class="btn btn-light" href="donate.html">Donate Now</a></div>
+                </div>
+                <div class="hero-art relative lg:col-span-5">
+                    <div class="arch rise-2"><img class="pimg aspect-[3/4]" loading="lazy" src="assets/images/hero.svg"
+                            alt="Illustration: Hero photo: add assets/images/hero.jpg"></div>
+                    <div
+                        class="drift absolute -bottom-6 -left-4 w-40 rounded-full border-4 border-forest overflow-hidden sm:-left-10 sm:w-48">
+                        <img class="pimg aspect-square" loading="lazy" src="assets/images/community.svg"
+                            alt="Illustration: Community"></div>
+                </div>
+            </div>
+        </section>
+        <section class="relative py-20 sm:py-28 ">
+            <div class="mx-auto max-w-7xl px-5 sm:px-8">
+                <div class="grid items-center gap-14 lg:grid-cols-12">
+                    <div class="reveal relative lg:col-span-5">
+                        <div class="arch"><img class="pimg aspect-[4/5]" loading="lazy" src="assets/images/hero.svg"
+                                alt="Illustration: About the foundation"></div>
+                    </div>
+                    <div class="reveal lg:col-span-7">
+                        <h2>A foundation built on showing up, again and again.</h2>
+                        <p class="text-lg">[Add a short introduction: who the foundation is, where it works and why it
+                            started. Write it in your own voice.]</p><a class="btn btn-forest" href="about.html">Read
+                            Our Story</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="relative py-20 sm:py-28 !pt-0">
+            <div class="mx-auto max-w-7xl px-5 sm:px-8">
+                <div class="grid gap-6 md:grid-cols-2">
+                    <div class="on-dark reveal rounded-[2rem] bg-forest p-10 text-white">
+                        <div class="icon-bubble mb-5"><i data-lucide="target" class="h-5 w-5" aria-hidden="true"></i>
+                        </div>
+                        <h2>Our Mission</h2>
+                        <p class="mb-0 text-white/80">[Add mission statement]</p>
+                    </div>
+                    <div class="on-dark reveal rounded-[2rem] bg-emerald p-10 text-white md:mt-10">
+                        <div class="icon-bubble mb-5 !bg-white/20 !text-white"><i data-lucide="eye" class="h-5 w-5"
+                                aria-hidden="true"></i></div>
+                        <h2>Our Vision</h2>
+                        <p class="mb-0 text-white/90">[Add vision statement]</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="relative py-20 sm:py-28 bg-white">
+            <div class="mx-auto max-w-7xl px-5 sm:px-8">
+                <div class="reveal mb-12 max-w-2xl">
+                    <h2>Our Programs</h2>
+                    <p class="text-lg text-char/75">Eight areas of work, each shaped with the communities we serve.</p>
+                </div>
+                <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"><a href="program-details.html#education"
+                        class="card lift reveal p-6 lg:col-span-2 lg:row-span-2 !bg-forest on-dark text-white">
+                        <div class="icon-bubble mb-4"><i data-lucide="book-open" class="h-5 w-5" aria-hidden="true"></i>
+                        </div>
+                        <h3>Education for Everyone</h3>
+                        <p class="mb-0 text-white/80">Supporting access to learning for children and young people.</p>
+                    </a><a href="program-details.html#child-welfare" class="card lift reveal p-6 ">
+                        <div class="icon-bubble mb-4"><i data-lucide="baby" class="h-5 w-5" aria-hidden="true"></i>
+                        </div>
+                        <h3>Child Welfare</h3>
+                        <p class="mb-0 text-char/75">Working to keep children safe, healthy and cared for.</p>
+                    </a><a href="program-details.html#healthcare" class="card lift reveal p-6 ">
+                        <div class="icon-bubble mb-4"><i data-lucide="heart-pulse" class="h-5 w-5"
+                                aria-hidden="true"></i></div>
+                        <h3>Healthcare Support</h3>
+                        <p class="mb-0 text-char/75">Helping families reach basic health services and awareness.</p>
+                    </a><a href="program-details.html#women" class="card lift reveal p-6 ">
+                        <div class="icon-bubble mb-4"><i data-lucide="flower-2" class="h-5 w-5" aria-hidden="true"></i>
+                        </div>
+                        <h3>Women Empowerment</h3>
+                        <p class="mb-0 text-char/75">Creating confidence, skills and opportunity for women.</p>
+                    </a><a href="program-details.html#food" class="card lift reveal p-6 ">
+                        <div class="icon-bubble mb-4"><i data-lucide="utensils" class="h-5 w-5" aria-hidden="true"></i>
+                        </div>
+                        <h3>Food Distribution</h3>
+                        <p class="mb-0 text-char/75">Sharing nutritious meals with people in need.</p>
+                    </a><a href="program-details.html#environment" class="card lift reveal p-6 ">
+                        <div class="icon-bubble mb-4"><i data-lucide="leaf" class="h-5 w-5" aria-hidden="true"></i>
+                        </div>
+                        <h3>Environmental Protection</h3>
+                        <p class="mb-0 text-char/75">Community action for cleaner, greener neighbourhoods.</p>
+                    </a><a href="program-details.html#skills" class="card lift reveal p-6 ">
+                        <div class="icon-bubble mb-4"><i data-lucide="wrench" class="h-5 w-5" aria-hidden="true"></i>
+                        </div>
+                        <h3>Skill Development</h3>
+                        <p class="mb-0 text-char/75">Practical training that leads toward livelihoods.</p>
+                    </a><a href="program-details.html#community" class="card lift reveal p-6 ">
+                        <div class="icon-bubble mb-4"><i data-lucide="house" class="h-5 w-5" aria-hidden="true"></i>
+                        </div>
+                        <h3>Community Development</h3>
+                        <p class="mb-0 text-char/75">Local projects shaped together with the people they serve.</p>
+                    </a></div>
+            </div>
+        </section>
+        <section class="relative py-20 sm:py-28 ">
+            <div class="mx-auto max-w-7xl px-5 sm:px-8">
+                <div class="reveal mb-12 max-w-2xl">
+                    <h2>Featured Projects</h2>
+                    <p class="text-lg text-char/75">Showcase your flagship projects here.</p>
+                </div>
+                <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    <article class="card lift reveal overflow-hidden"><img class="pimg aspect-[16/10]" loading="lazy"
+                            src="assets/images/education.svg" alt="Illustration: Project photo">
+                        <div class="p-6"><span class="tag">Placeholder</span>
+                            <h3 class="mt-2">[Project name]</h3>
+                            <p>[Describe the project, who it serves and its status.]</p><a
+                                class="font-semibold text-emerald underline" href="programs.html">View programs</a>
+                        </div>
+                    </article>
+                    <article class="card lift reveal overflow-hidden"><img class="pimg aspect-[16/10]" loading="lazy"
+                            src="assets/images/healthcare.svg" alt="Illustration: Project photo">
+                        <div class="p-6"><span class="tag">Placeholder</span>
+                            <h3 class="mt-2">[Project name]</h3>
+                            <p>[Describe the project, who it serves and its status.]</p><a
+                                class="font-semibold text-emerald underline" href="programs.html">View programs</a>
+                        </div>
+                    </article>
+                    <article class="card lift reveal overflow-hidden"><img class="pimg aspect-[16/10]" loading="lazy"
+                            src="assets/images/environment.svg" alt="Illustration: Project photo">
+                        <div class="p-6"><span class="tag">Placeholder</span>
+                            <h3 class="mt-2">[Project name]</h3>
+                            <p>[Describe the project, who it serves and its status.]</p><a
+                                class="font-semibold text-emerald underline" href="programs.html">View programs</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="on-dark relative overflow-hidden bg-forest py-20 text-white sm:py-28">
+            <div class="sun -left-20 -top-20 h-80 w-80" aria-hidden="true"></div>
+            <div class="mx-auto max-w-7xl px-5 sm:px-8 relative">
+                <div class="reveal mb-12 max-w-2xl">
+                    <h2>Our impact, in numbers</h2>
+                    <p class="text-white/80">Placeholder figures. Replace each data-count value with a verified number.
+                    </p>
+                </div>
+                <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+                    <div class="reveal"><b class="block font-['Young_Serif'] text-6xl text-gold font-normal"
+                            data-count="0">0</b><span class="text-white/80">People Helped</span><span
+                            class="tag mt-2 block w-fit">Placeholder figure</span></div>
+                    <div class="reveal"><b class="block font-['Young_Serif'] text-6xl text-gold font-normal"
+                            data-count="0">0</b><span class="text-white/80">Children Supported</span><span
+                            class="tag mt-2 block w-fit">Placeholder figure</span></div>
+                    <div class="reveal"><b class="block font-['Young_Serif'] text-6xl text-gold font-normal"
+                            data-count="0">0</b><span class="text-white/80">Volunteers</span><span
+                            class="tag mt-2 block w-fit">Placeholder figure</span></div>
+                    <div class="reveal"><b class="block font-['Young_Serif'] text-6xl text-gold font-normal"
+                            data-count="0">0</b><span class="text-white/80">Communities Reached</span><span
+                            class="tag mt-2 block w-fit">Placeholder figure</span></div>
+                </div>
+            </div>
+        </section>
+        <section class="relative py-20 sm:py-28 ">
+            <div class="mx-auto max-w-7xl px-5 sm:px-8">
+                <div class="reveal mb-12 max-w-2xl">
+                    <h2>Community Success Stories</h2>
+                </div>
+                <div class="card dashed reveal p-6 max-w-3xl"><span class="tag">Placeholder</span>
+                    <p class="mb-0 mt-2">Add real stories here, only with the written consent of the people involved. No
+                        stories or testimonials have been invented for this site.</p>
+                </div>
+            </div>
+        </section>
+        <section class="relative py-20 sm:py-28 bg-white">
+            <div class="mx-auto max-w-7xl px-5 sm:px-8">
+                <div class="mb-10 flex flex-wrap items-end justify-between gap-4">
+                    <div class="reveal">
+                        <h2>From the field</h2>
+                        <p class="mb-0 text-char/75">A glimpse of the gallery. Photos will appear here.</p>
+                    </div><a class="btn btn-line" href="gallery.html">Open the gallery</a>
+                </div>
+                <div class="masonry"><img class="pimg reveal aspect-[3/4]" loading="lazy"
+                        src="assets/images/environment.svg" alt="Illustration: Community activity"><img
+                        class="pimg reveal aspect-square" loading="lazy" src="assets/images/food.svg"
+                        alt="Illustration: Community activity"><img class="pimg reveal aspect-[4/3]" loading="lazy"
+                        src="assets/images/women.svg" alt="Illustration: Community activity"><img
+                        class="pimg reveal aspect-square" loading="lazy" src="assets/images/community.svg"
+                        alt="Illustration: Community activity"><img class="pimg reveal aspect-[3/4]" loading="lazy"
+                        src="assets/images/child.svg" alt="Illustration: Community activity"><img
+                        class="pimg reveal aspect-[4/3]" loading="lazy" src="assets/images/skills.svg"
+                        alt="Illustration: Community activity"></div>
+            </div>
+        </section>
+        <section class="relative py-20 sm:py-28 ">
+            <div class="mx-auto max-w-7xl px-5 sm:px-8">
+                <div class="reveal mb-12 max-w-2xl">
+                    <h2>Latest Events</h2>
+                </div>
+                <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    <article class="card lift reveal flex gap-5 p-5">
+                        <div class="date-block shrink-0">
+                            <div><b>DD</b><br><small>Mon</small></div>
+                        </div>
+                        <div><span class="tag">Placeholder</span>
+                            <h3 class="mt-2"><a href="event-details.html">Back-to-School Kit Week</a></h3>
+                            <p class="mb-2 text-sm text-char/70"><i data-lucide="map-pin" class="mr-1 inline h-4 w-4"
+                                    aria-hidden="true"></i>Community Hall, New Delhi (demo)<br><i data-lucide="clock"
+                                    class="mr-1 inline h-4 w-4" aria-hidden="true"></i>10:00 AM</p><a
+                                class="btn btn-line !py-1.5 text-sm" href="event-details.html#register">Register Now</a>
+                        </div>
+                    </article>
+                    <article class="card lift reveal flex gap-5 p-5">
+                        <div class="date-block shrink-0">
+                            <div><b>DD</b><br><small>Mon</small></div>
+                        </div>
+                        <div><span class="tag">Placeholder</span>
+                            <h3 class="mt-2"><a href="event-details.html">Winter Health Camp</a></h3>
+                            <p class="mb-2 text-sm text-char/70"><i data-lucide="map-pin" class="mr-1 inline h-4 w-4"
+                                    aria-hidden="true"></i>Learning Centre, Delhi (demo)<br><i data-lucide="clock"
+                                    class="mr-1 inline h-4 w-4" aria-hidden="true"></i>9:30 AM</p><a
+                                class="btn btn-line !py-1.5 text-sm" href="event-details.html#register">Register Now</a>
+                        </div>
+                    </article>
+                    <article class="card lift reveal flex gap-5 p-5">
+                        <div class="date-block shrink-0">
+                            <div><b>DD</b><br><small>Mon</small></div>
+                        </div>
+                        <div><span class="tag">Placeholder</span>
+                            <h3 class="mt-2"><a href="event-details.html">Sapling Drive</a></h3>
+                            <p class="mb-2 text-sm text-char/70"><i data-lucide="map-pin" class="mr-1 inline h-4 w-4"
+                                    aria-hidden="true"></i>Public Park, Delhi (demo)<br><i data-lucide="clock"
+                                    class="mr-1 inline h-4 w-4" aria-hidden="true"></i>4:00 PM</p><a
+                                class="btn btn-line !py-1.5 text-sm" href="event-details.html#register">Register Now</a>
+                        </div>
+                    </article>
+                </div>
+                <p class="mt-8"><a class="font-semibold text-emerald underline" href="events.html">See all events</a>
+                </p>
+            </div>
+        </section>
+        <section class="relative py-20 sm:py-28 !pt-0">
+            <div class="mx-auto max-w-7xl px-5 sm:px-8">
+                <div class="grid gap-6 lg:grid-cols-2">
+                    <div
+                        class="on-dark reveal relative overflow-hidden rounded-[2rem] bg-emerald p-8 text-white sm:p-12">
+                        <div class="sun -right-10 -top-10 h-56 w-56" aria-hidden="true"></div>
+                        <div class="relative">
+                            <h2>Give your time</h2>
+                            <p class="max-w-md text-white/80">Lend your skills to a program near you.</p><a
+                                class="btn btn-gold" href="volunteer.html">Become a Volunteer</a>
+                        </div>
+                    </div>
+                    <div
+                        class="on-dark reveal relative overflow-hidden rounded-[2rem] bg-forest p-8 text-white sm:p-12">
+                        <div class="sun -right-10 -top-10 h-56 w-56" aria-hidden="true"></div>
+                        <div class="relative">
+                            <h2>Give to the work</h2>
+                            <p class="max-w-md text-white/80">Online payments will open once a payment gateway is
+                                connected.</p><a class="btn btn-gold" href="donate.html">Donate Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="relative py-20 sm:py-28 bg-white">
+            <div class="mx-auto max-w-7xl px-5 sm:px-8">
+                <div class="reveal mx-auto max-w-2xl text-center">
+                    <h2>Stay in the loop</h2>
+                    <p>Get updates on programs and events.</p>
+                    <div class="text-left">
+                        <form data-validate novalidate aria-label="Newsletter">
+                            <div class="field"><label for="news-email">Email address</label><input id="news-email"
+                                    name="email" type="email" autocomplete="off" required
+                                    data-msg="Enter a valid email address.">
+                                <div class="err" aria-live="polite"></div>
+                            </div><button class="btn btn-forest" type="submit">Subscribe</button>
+                            <div class="form-msg" hidden role="status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="on-dark relative overflow-hidden bg-forest pb-8 pt-16 text-white/80">
+        <div class="sun -right-24 -top-24 h-80 w-80 opacity-60" aria-hidden="true"></div>
+        <div class="mx-auto max-w-7xl px-5 sm:px-8 relative grid gap-10 md:grid-cols-12">
+            <div class="md:col-span-4"><a href="index.html"
+                    class="mb-3 flex items-center gap-2.5 font-['Young_Serif'] text-2xl text-white"><img
+                        src="assets/logo/logo.svg" alt="" width="40" height="40">Bright Future Foundation</a>
+                <p>Small acts, big changes, brighter futures.</p>
+            </div>
+            <div class="md:col-span-2">
+                <h3>Explore</h3>
+                <ul class="space-y-1.5 text-sm">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="impact.html">Impact</a></li>
+                    <li><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="team.html">Team</a></li>
+                    <li><a href="our-story.html">Our Story</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="md:col-span-3">
+                <h3>Get involved</h3>
+                <ul class="space-y-1.5 text-sm">
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                </ul>
+            </div>
+            <div class="md:col-span-3">
+                <h3>Reach us</h3>
+                <ul class="space-y-1.5 text-sm">
+                    <li>Phone: +91 00000 00000 (demo number)</li>
+                    <li>Email: hello@example.org (demo email)</li>
+                    <li>12 Sample Road, New Delhi (demo address)</li>
+                </ul>
+                <div class="mt-4" data-social-row></div>
+            </div>
+        </div>
+        <div class="mx-auto max-w-7xl px-5 sm:px-8 relative mt-10 border-t border-white/15 pt-5 text-sm">&copy; 2026
+            Bright Future Foundation. All rights reserved.</div>
+    </footer>
+    <button class="to-top" aria-label="Back to top"><i data-lucide="arrow-up" class="h-5 w-5"
+            aria-hidden="true"></i></button>
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+    <script src="js/social.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/counters.js"></script>
+    <script src="js/forms.js"></script>
+</body>
+
+</html>

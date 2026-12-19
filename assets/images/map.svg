@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustrative community office location map">
+  <rect width="800" height="500" fill="#E6EFE9"/>
+  <!-- Park blocks -->
+  <rect x="45" y="40" width="190" height="125" rx="20" fill="#CFE3D6"/>
+  <rect x="550" y="310" width="205" height="145" rx="20" fill="#CFE3D6"/>
+  <rect x="560" y="45" width="180" height="110" rx="20" fill="#F3EBD3"/>
+  <!-- Roads -->
+  <path d="M0 245q210-35 400 10t400-25" stroke="#FFFFFF" stroke-width="26" fill="none"/>
+  <path d="M0 390q280 30 520-20t280 10" stroke="#FFFFFF" stroke-width="18" fill="none"/>
+  <path d="M275 0l55 500" stroke="#FFFFFF" stroke-width="22" fill="none"/>
+  <path d="M510 0l-45 500" stroke="#FFFFFF" stroke-width="18" fill="none"/>
+  <!-- Road center dashes -->
+  <path d="M0 245q210-35 400 10t400-25" stroke="#D6A84F" stroke-width="2.5" stroke-dasharray="12 10" fill="none"/>
+  <!-- Pin -->
+  <g transform="translate(395,210)">
+    <ellipse cx="0" cy="48" rx="24" ry="8" fill="#123B2A" opacity="0.22"/>
+    <path d="M0-42c-22 0-40 18-40 40 0 30 40 82 40 82s40-52 40-82c0-22-18-40-40-40z" fill="#123B2A"/>
+    <circle cx="0" cy="-2" r="16" fill="#D6A84F"/>
+  </g>
+  <!-- Demo label card -->
+  <rect x="235" y="315" width="320" height="58" rx="14" fill="#FFFFFF" stroke="#D5DFD8" stroke-width="2"/>
+  <text x="395" y="341" text-anchor="middle" font-family="Figtree, sans-serif" font-size="14" font-weight="700" fill="#123B2A">Bright Future Foundation (Demo Office)</text>
+  <text x="395" y="361" text-anchor="middle" font-family="Figtree, sans-serif" font-size="12" fill="#4A5A50">240 Meadowbrook Avenue, Suite 300</text>
+</svg>

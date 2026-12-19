@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Child Welfare and Safe Spaces illustration">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E4F1EA"/>
+      <stop offset="100%" stop-color="#F6ECD0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#sky)"/>
+  <circle cx="640" cy="115" r="56" fill="#D6A84F"/>
+  <path d="M0 420q200-50 400-10t400-20v170H0z" fill="#21865B"/>
+  <path d="M0 465q260-35 500 5t300-15v105H0z" fill="#123B2A"/>
+  <!-- Tree & Swing / Playground -->
+  <path d="M180 425V190" stroke="#5C4033" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="180" cy="165" r="95" fill="#123B2A"/>
+  <circle cx="245" cy="185" r="65" fill="#21865B"/>
+  <circle cx="120" cy="190" r="62" fill="#21865B"/>
+  <!-- Children playing / reading together -->
+  <g transform="translate(360,265)">
+    <circle cx="40" cy="40" r="24" fill="#D29267"/>
+    <path d="M15 150c0-48 16-80 25-80s25 32 25 80z" fill="#D6A84F"/>
+    <circle cx="115" cy="48" r="22" fill="#C4835A"/>
+    <path d="M92 150c0-44 14-74 23-74s23 30 23 74z" fill="#FFFFFF"/>
+    <circle cx="188" cy="36" r="25" fill="#DFA279"/>
+    <path d="M162 150c0-50 17-84 26-84s26 34 26 84z" fill="#123B2A"/>
+  </g>
+  <!-- Kite in sky -->
+  <polygon points="480,105 515,135 480,175 445,135" fill="#D6A84F" stroke="#123B2A" stroke-width="3"/>
+  <path d="M480 175c12 38-18 65 8 100" fill="none" stroke="#123B2A" stroke-width="2" stroke-dasharray="5 5"/>
+</svg>
