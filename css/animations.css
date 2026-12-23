@@ -1,0 +1,68 @@
+/* Animations: hidden state applies only when JS is running (html.js) */
+.js .reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity .7s ease, transform .7s ease;
+    transition-delay: var(--d, 0s)
+}
+
+.js .reveal.in {
+    opacity: 1;
+    transform: none
+}
+
+@keyframes rise {
+    from {
+        opacity: 0;
+        transform: translateY(26px)
+    }
+
+    to {
+        opacity: 1;
+        transform: none
+    }
+}
+
+@keyframes drift {
+
+    0%,
+    100% {
+        transform: translateY(0)
+    }
+
+    50% {
+        transform: translateY(-12px)
+    }
+}
+
+.rise {
+    animation: rise .9s ease both
+}
+
+.rise-2 {
+    animation: rise .9s .15s ease both
+}
+
+.rise-3 {
+    animation: rise .9s .3s ease both
+}
+
+.drift {
+    animation: drift 7s ease-in-out infinite
+}
+
+@media(prefers-reduced-motion:reduce) {
+    * {
+        animation: none !important;
+        transition: none !important
+    }
+
+    html {
+        scroll-behavior: auto
+    }
+
+    .js .reveal {
+        opacity: 1;
+        transform: none
+    }
+}

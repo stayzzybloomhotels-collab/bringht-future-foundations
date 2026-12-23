@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Photo Gallery | Bright Future Foundation</title>
+<meta content="Browse Bright Future Foundation's photo gallery across education, healthcare, women empowerment, tree plantation, community events, and volunteer activities." name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="Bright Future Foundation" property="og:site_name"/>
+<meta content="Photo Gallery | Bright Future Foundation" property="og:title"/>
+<meta content="Browse Bright Future Foundation's photo gallery across education, healthcare, women empowerment, tree plantation, community events, and volunteer activities." property="og:description"/>
+<meta content="assets/images/og-image.jpg" property="og:image"/>
+<link href="assets/images/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script>document.documentElement.classList.add('js')</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Young+Serif&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: '#123B2A',
+            emerald: '#21865B',
+            gold: '#FFC62B',
+            ivory: '#F8F7F1',
+            char: '#202923'
+          }
+        }
+      }
+    }
+  </script>
+<link href="css/custom.css" rel="stylesheet"/>
+<link href="css/animations.css" rel="stylesheet"/>
+<link href="css/responsive.css" rel="stylesheet"/>
+</head>
+<body data-page="gallery" data-page-id="gallery">
+<div aria-hidden="true" id="progress"></div>
+<a class="sr-skip" href="#main">Skip to content</a>
+<!--HDR-->
+<header class="site-header">
+<div class="mx-auto max-w-7xl px-5 sm:px-8 flex items-center justify-between py-2.5 gap-4">
+<a aria-label="Bright Future Foundation home" class="brand" href="index.html">
+<img alt="Bright Future Foundation logo" height="52" src="assets/logo/logo.png" width="52"/>
+<span><b>Bright Future<br class="hidden sm:inline"/> Foundation</b><small class="hidden sm:block">Educate • Empower • Build Tomorrow</small></span>
+</a>
+<nav aria-label="Main" class="hidden items-center gap-0.5 xl:gap-1 lg:flex">
+<a class="nav-link" data-nav="home" href="index.html">Home</a>
+<div class="dd">
+<button aria-controls="dd-about" aria-expanded="false" aria-haspopup="true" class="nav-link" data-nav="about">About Us <i aria-hidden="true" class="h-4 w-4" data-lucide="chevron-down"></i></button>
+<div class="dd-menu" id="dd-about">
+<a href="about.html">About Us</a>
+<a href="our-story.html">Our Story</a>
+<a href="our-team.html">Our Team</a>
+</div>
+</div>
+<div class="dd">
+<button aria-controls="dd-prog" aria-expanded="false" aria-haspopup="true" class="nav-link" data-nav="programs udaan">Our Projects <i aria-hidden="true" class="h-4 w-4" data-lucide="chevron-down"></i></button>
+<div class="dd-menu" id="dd-prog">
+<a class="font-semibold" href="project-udaan.html">Project Udaan</a>
+
+<a href="education.html">Education Support</a>
+<a href="healthcare.html">Community Healthcare</a>
+
+<a href="women-empowerment.html">Women Empowerment</a>
+<a href="environment.html">Environment Protection</a>
+<a href="program-details.html#food">Food &amp; Nutrition Support</a>
+<a href="program-details.html#skills">Skill Development</a>
+<a href="program-details.html#child-welfare">Child Welfare</a>
+
+</div>
+</div>
+<a class="nav-link" data-nav="volunteer" href="volunteer.html">Volunteer</a>
+<a class="nav-link" href="project-udaan.html#transparency">Transparency</a>
+<a class="nav-link" data-nav="gallery" href="gallery.html">Gallery</a>
+<a class="nav-link" data-nav="faq" href="faq.html">FAQ</a>
+<a class="nav-link" data-nav="contact" href="contact.html">Contact Us</a>
+</nav>
+<a class="btn btn-gold nav-donate" data-donate="" href="donate.html?amount=100">Donate ₹100</a>
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu" class="rounded-xl border border-[color:var(--line)] p-2.5 lg:hidden" id="navToggle">
+<i aria-hidden="true" class="h-5 w-5" data-lucide="menu"></i>
+</button>
+</div>
+<nav aria-label="Mobile" class="mobile-menu lg:!hidden" id="mobileMenu">
+<a href="index.html">Home</a>
+<details><summary>About Us</summary>
+<a href="about.html">About Us</a><a href="our-story.html">Our Story</a><a href="our-team.html">Our Team</a>
+</details>
+<details><summary>Our Projects</summary>
+<a class="font-semibold" href="project-udaan.html">Project Udaan</a>
+
+<a href="education.html">Education Support</a>
+<a href="healthcare.html">Community Healthcare</a>
+
+<a href="women-empowerment.html">Women Empowerment</a>
+<a href="environment.html">Environment Protection</a>
+<a href="program-details.html#food">Food &amp; Nutrition Support</a>
+<a href="program-details.html#skills">Skill Development</a>
+<a href="program-details.html#child-welfare">Child Welfare</a>
+
+</details>
+<a href="volunteer.html">Volunteer</a>
+<a href="project-udaan.html#transparency">Transparency</a>
+<a href="gallery.html">Gallery</a>
+<a href="faq.html">FAQ</a>
+<a href="contact.html">Contact Us</a>
+<a class="btn btn-gold mt-4 !border-0 w-full" data-donate="" href="donate.html?amount=100">Donate ₹100</a>
+</nav>
+</header>
+<!--/HDR-->
+<main id="main">
+<section class="on-dark relative overflow-hidden bg-forest text-white">
+<div aria-hidden="true" class="sun -right-20 -top-28 h-96 w-96"></div>
+<div class="mx-auto max-w-7xl px-5 sm:px-8 relative py-16 sm:py-24">
+<span class="tag !bg-white/15 !text-gold mb-3">Visual Archive</span>
+<h1 class="rise !text-white">Moments That Matter</h1>
+<p class="max-w-2xl text-lg text-white/85">Explore highlights from classrooms, health camps, tree plantations, women's cooperatives, and volunteer drives. Click any photo to open the lightbox view.</p>
+</div>
+</section>
+<section class="relative py-16 sm:py-24">
+<div class="mx-auto max-w-7xl px-5 sm:px-8">
+<div aria-label="Filter gallery by category" class="mb-8 flex flex-wrap gap-2" role="group">
+<button aria-pressed="true" class="chip active" data-filter="all">All Photos</button>
+<button aria-pressed="false" class="chip" data-filter="education">Education</button>
+<button aria-pressed="false" class="chip" data-filter="healthcare">Healthcare</button>
+<button aria-pressed="false" class="chip" data-filter="events">Community Events</button>
+<button aria-pressed="false" class="chip" data-filter="environment">Tree Plantation</button>
+<button aria-pressed="false" class="chip" data-filter="volunteer">Volunteers</button>
+<button aria-pressed="false" class="chip" data-filter="women">Women Empowerment</button>
+<button aria-pressed="false" class="chip" data-filter="awareness">Awareness Campaigns</button>
+</div>
+<p class="card p-6 text-center text-char/75" hidden="" id="gallery-empty">No photos found for this category.</p>
+<div class="masonry">
+<button aria-label="Open photo: Young children practising Hindi letters on slates" class="g-item" data-caption="Young children practising Hindi letters on slates (illustrative image)." data-cat="education" type="button">
+<img alt="Young children practising Hindi letters on slates" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/slates.webp"/>
+<span class="g-cap">Education • Young children practising Hindi letters on slates</span>
+</button>
+<button aria-label="Open photo: Children studying in a crowded classroom" class="g-item" data-caption="Children studying in a crowded classroom (illustrative image)." data-cat="education" type="button">
+<img alt="Children studying in a crowded classroom" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/classroom.webp"/>
+<span class="g-cap">Education • Children studying in a crowded classroom</span>
+</button>
+<button aria-label="Open photo: Two young children at their school desk" class="g-item" data-caption="Two young children at their school desk (illustrative image)." data-cat="education" type="button">
+<img alt="Two young children at their school desk" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/desks.webp"/>
+<span class="g-cap">Education • Two young children at their school desk</span>
+</button>
+<button aria-label="Open photo: Schoolchildren receiving school bags and books" class="g-item" data-caption="Schoolchildren receiving school bags and books (illustrative image)." data-cat="education" type="button">
+<img alt="Schoolchildren receiving school bags and books" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/kits.webp"/>
+<span class="g-cap">Education • Schoolchildren receiving school bags and books</span>
+</button>
+<button aria-label="Open photo: Health worker checking an elderly woman at a community camp" class="g-item" data-caption="Health worker checking an elderly woman at a community camp (illustrative image)." data-cat="healthcare" type="button">
+<img alt="Health worker checking an elderly woman at a community camp" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/health.webp"/>
+<span class="g-cap">Healthcare • Health worker checking an elderly woman at a community camp</span>
+</button>
+<button aria-label="Open photo: Women in a self-help group reviewing papers in a circle" class="g-item" data-caption="Women in a self-help group reviewing papers in a circle (illustrative image)." data-cat="women" type="button">
+<img alt="Women in a self-help group reviewing papers in a circle" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/shg.webp"/>
+<span class="g-cap">Women Empowerment • Women in a self-help group reviewing papers in a circle</span>
+</button>
+<button aria-label="Open photo: Woman stitching on a sewing machine at home" class="g-item" data-caption="Woman stitching on a sewing machine at home (illustrative image)." data-cat="women" type="button">
+<img alt="Woman stitching on a sewing machine at home" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/sewing.webp"/>
+<span class="g-cap">Women Empowerment • Woman stitching on a sewing machine at home</span>
+</button>
+<button aria-label="Open photo: Two women working at sewing machines in a tailoring workshop" class="g-item" data-caption="Two women working at sewing machines in a tailoring workshop (illustrative image)." data-cat="women" type="button">
+<img alt="Two women working at sewing machines in a tailoring workshop" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/tailors.webp"/>
+<span class="g-cap">Women Empowerment • Two women working at sewing machines in a tailoring workshop</span>
+</button>
+<button aria-label="Open photo: Group of women gathered outside a home" class="g-item" data-caption="Group of women gathered outside a home (illustrative image)." data-cat="events" type="button">
+<img alt="Group of women gathered outside a home" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/women.webp"/>
+<span class="g-cap">Community • Group of women gathered outside a home</span>
+</button>
+<button aria-label="Open photo: Community members meeting in a circle outdoors" class="g-item" data-caption="Community members meeting in a circle outdoors (illustrative image)." data-cat="events" type="button">
+<img alt="Community members meeting in a circle outdoors" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/meeting.webp"/>
+<span class="g-cap">Community • Community members meeting in a circle outdoors</span>
+</button>
+<button aria-label="Open photo: Children playing on a swing" class="g-item" data-caption="Children playing on a swing (illustrative image)." data-cat="events" type="button">
+<img alt="Children playing on a swing" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/swing.webp"/>
+<span class="g-cap">Community • Children playing on a swing</span>
+</button>
+<button aria-label="Open photo: Villagers walking across a green field" class="g-item" data-caption="Villagers walking across a green field (illustrative image)." data-cat="awareness" type="button">
+<img alt="Villagers walking across a green field" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/fields.webp"/>
+<span class="g-cap">Awareness • Villagers walking across a green field</span>
+</button>
+<button aria-label="Open photo: Two women planting and tending young trees" class="g-item" data-caption="Two women planting and tending young trees (illustrative image)." data-cat="environment" type="button">
+<img alt="Two women planting and tending young trees" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/planting.webp"/>
+<span class="g-cap">Tree Plantation • Two women planting and tending young trees</span>
+</button>
+<button aria-label="Open photo: Volunteers handing out supplies to families" class="g-item" data-caption="Volunteers handing out supplies to families (illustrative image)." data-cat="volunteer" type="button">
+<img alt="Volunteers handing out supplies to families" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/outreach.webp"/>
+<span class="g-cap">Volunteers • Volunteers handing out supplies to families</span>
+</button>
+<button aria-label="Open photo: Woman cooking a family meal in an outdoor shelter" class="g-item" data-caption="Woman cooking a family meal in an outdoor shelter (illustrative image)." data-cat="events" type="button">
+<img alt="Woman cooking a family meal in an outdoor shelter" class="w-full h-auto object-cover aspect-[4/3]" loading="lazy" src="assets/images/photos/kitchen.webp"/>
+<span class="g-cap">Community • Woman cooking a family meal in an outdoor shelter</span>
+</button>
+</div>
+</div>
+</section>
+<section aria-labelledby="vid-h" class="relative pb-20 sm:pb-24" id="videos">
+<div class="mx-auto max-w-7xl px-5 sm:px-8">
+<div class="reveal mb-8 max-w-2xl">
+<span class="tag tag-emerald mb-2">Video Archive</span>
+<h2 id="vid-h">Our Videos</h2>
+<p class="text-char/75 mb-0">Watch field updates, meal drives, and community stories from Bright Future Foundation.</p>
+</div>
+<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+<article class="card reveal overflow-hidden flex flex-col">
+<div class="aspect-video w-full bg-forest/10"><iframe allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full border-0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/69A3K9QQ4YQ?rel=0" title="Bright Future Foundation: Sapno Ka Safar | Free Education, Food, Medical Help &amp; Women | sapna jaha  | Bright Future Foundation"></iframe></div>
+<div class="p-4 flex-1"><h3 class="!font-['Figtree',system-ui,sans-serif] !font-bold !text-base !mb-0 text-char">Bright Future Foundation: Sapno Ka Safar | Free Education, Food, Medical Help &amp; Women | sapna jaha  | Bright Future Foundation</h3></div>
+</article>
+<article class="card reveal overflow-hidden flex flex-col">
+<div class="aspect-video w-full bg-forest/10"><iframe allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full border-0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/HPs5IGDA5Lg?rel=0" title="“A Nutritional Divide: A fight for fair access “ | Bright Future Foundation"></iframe></div>
+<div class="p-4 flex-1"><h3 class="!font-['Figtree',system-ui,sans-serif] !font-bold !text-base !mb-0 text-char">“A Nutritional Divide: A fight for fair access “ | Bright Future Foundation</h3></div>
+</article>
+<article class="card reveal overflow-hidden flex flex-col">
+<div class="aspect-video w-full bg-forest/10"><iframe allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full border-0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/P3Ww6aZPjVs?rel=0" title="#youtube  “Share a Meal, Spread a Smile”| Brightfuturefoundation | | Bright Future Foundation"></iframe></div>
+<div class="p-4 flex-1"><h3 class="!font-['Figtree',system-ui,sans-serif] !font-bold !text-base !mb-0 text-char">#youtube  “Share a Meal, Spread a Smile”| Brightfuturefoundation | | Bright Future Foundation</h3></div>
+</article>
+<article class="card reveal overflow-hidden flex flex-col">
+<div class="aspect-video w-full bg-forest/10"><iframe allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full border-0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/_BMXtmd1lbE?rel=0" title="helping hopeless people | Brightfuturefoundation07 | | Bright Future Foundation"></iframe></div>
+<div class="p-4 flex-1"><h3 class="!font-['Figtree',system-ui,sans-serif] !font-bold !text-base !mb-0 text-char">helping hopeless people | Brightfuturefoundation07 | | Bright Future Foundation</h3></div>
+</article>
+<article class="card reveal overflow-hidden flex flex-col">
+<div class="aspect-video w-full bg-forest/10"><iframe allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full border-0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/YcqHF8Prtfc?rel=0" title="15th August Is Not Just For Independence Day Celebration But Spreading Love From Heart ❤️#humanity | Bright Future Foundation"></iframe></div>
+<div class="p-4 flex-1"><h3 class="!font-['Figtree',system-ui,sans-serif] !font-bold !text-base !mb-0 text-char">15th August Is Not Just For Independence Day Celebration But Spreading Love From Heart ❤️#humanity | Bright Future Foundation</h3></div>
+</article>
+<article class="card reveal overflow-hidden flex flex-col">
+<div class="aspect-video w-full bg-forest/10"><iframe allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="w-full h-full border-0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/4R8eUi0syBM?rel=0" title="Trip Mata 🙏🏻 Vaishnodevi (like share and subscribe) | bright future foundation | | Bright Future Foundation"></iframe></div>
+<div class="p-4 flex-1"><h3 class="!font-['Figtree',system-ui,sans-serif] !font-bold !text-base !mb-0 text-char">Trip Mata 🙏🏻 Vaishnodevi (like share and subscribe) | bright future foundation | | Bright Future Foundation</h3></div>
+</article>
+</div>
+</div>
+</section>
+<!-- Lightbox Modal -->
+<dialog aria-label="Gallery photo preview" id="lb">
+<div class="flex items-center justify-between mb-3">
+<span class="tag" id="lb-count">1 / 12</span>
+<button aria-label="Close lightbox" class="btn btn-line !py-1.5 !px-3.5 text-sm" id="lb-close" type="button">
+<i aria-hidden="true" class="h-4 w-4" data-lucide="x"></i> Close
+        </button>
+</div>
+<div id="lb-body"></div>
+<p class="mt-3 text-sm font-semibold text-forest mb-4" id="lb-cap"></p>
+<div class="flex items-center justify-between gap-3">
+<button aria-label="Previous photo" class="btn btn-line !py-2 !px-4 text-sm" id="lb-prev" type="button">
+<i aria-hidden="true" class="h-4 w-4" data-lucide="chevron-left"></i> Previous
+        </button>
+<button aria-label="Next photo" class="btn btn-forest !py-2 !px-4 text-sm" id="lb-next" type="button">
+          Next <i aria-hidden="true" class="h-4 w-4" data-lucide="chevron-right"></i>
+</button>
+</div>
+</dialog>
+</main>
+<!--FTR-->
+<section aria-label="Newsletter" class="stay-strip">
+<div class="mx-auto max-w-7xl px-5 sm:px-8 py-6 grid gap-5 lg:grid-cols-12 items-center">
+<div class="lg:col-span-4 flex items-center gap-3">
+<i aria-hidden="true" class="h-9 w-9 text-gold shrink-0" data-lucide="mail"></i>
+<div><p class="!mb-0 font-extrabold text-lg text-gold">Stay Connected</p><p class="!mb-0 text-sm text-white/85">Get updates about Project Udaan and our latest activities.</p></div>
+</div>
+<form aria-label="Newsletter sign-up" class="lg:col-span-5" data-ok="Thank you! Your email looks valid. Newsletter delivery is not connected yet, so nothing was stored or sent." data-reset-on-ok="true" data-validate="" novalidate="">
+<div class="field !mb-0">
+<label class="sr-only" for="footer-news-email">Email address</label>
+<div class="flex"><input autocomplete="email" data-msg="Enter a valid email address." id="footer-news-email" name="email" placeholder="Enter your email address" required="" type="email"/><button type="submit">Subscribe →</button></div>
+<div aria-live="polite" class="err !text-amber-200 !text-xs"></div>
+</div>
+<div class="form-msg !text-xs !py-2" hidden="" role="status"></div>
+</form>
+<div class="lg:col-span-3 flex lg:justify-end"><div class="flex items-center gap-1" data-social-row=""></div></div>
+</div>
+</section>
+<footer class="on-dark relative overflow-hidden bg-forest pb-6 pt-12 text-white/85" style="background:var(--leaf-dark)">
+<div class="mx-auto max-w-7xl px-5 sm:px-8 relative grid gap-10 md:grid-cols-12">
+<div class="md:col-span-4">
+<a aria-label="Bright Future Foundation home" class="mb-3 flex items-center gap-3 text-white" href="index.html">
+<img alt="Bright Future Foundation logo" class="ftr-logo" height="76" src="assets/logo/logo.png" width="76"/>
+<span class="font-extrabold text-2xl leading-tight">Bright Future<br/>Foundation</span>
+</a>
+<p class="text-sm text-white/80 mb-1">Educate • Empower • Build Tomorrow</p>
+<p class="text-gold font-semibold text-sm">Together We Can Build a Brighter Tomorrow.</p>
+</div>
+<div class="md:col-span-3">
+<h3 class="text-lg mb-3 !text-white">Quick Links</h3>
+<ul class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
+<li><a href="index.html">Home</a></li><li><a href="project-udaan.html#transparency">Transparency</a></li>
+<li><a href="about.html">About Us</a></li><li><a href="gallery.html">Gallery</a></li>
+<li><a href="project-udaan.html">Our Projects</a></li><li><a href="faq.html">FAQ</a></li>
+<li><a href="impact.html">Our Impact</a></li><li><a href="contact.html">Contact Us</a></li>
+<li><a href="volunteer.html">Volunteer</a></li><li><a href="events.html">Events</a></li>
+</ul>
+</div>
+<div class="md:col-span-3">
+<h3 class="text-lg mb-3 !text-white">Our Address</h3>
+<ul class="space-y-2 text-sm">
+<li class="flex gap-2"><i aria-hidden="true" class="h-4 w-4 mt-0.5 shrink-0 text-gold" data-lucide="map-pin"></i><span>Bulandshahr, Uttar Pradesh, India<br/>Work area: Noida, Uttar Pradesh</span></li>
+<li class="flex gap-2"><i aria-hidden="true" class="h-4 w-4 mt-0.5 shrink-0 text-gold" data-lucide="mail"></i><a class="break-all" href="mailto:brightfuturefoundation07@gmail.com">brightfuturefoundation07@gmail.com</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<h3 class="text-lg mb-3 !text-white">Our Commitment</h3>
+<p class="text-sm text-white/80 mb-2">Together, we can build a brighter future for every child.</p>
+<span class="script-note">Project Udaan</span>
+</div>
+</div>
+<div class="mx-auto max-w-7xl px-5 sm:px-8 relative mt-9 border-t border-white/15 pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-white/75">
+<p class="!mb-0">© 2026 Bright Future Foundation. All Rights Reserved.</p>
+<div class="flex flex-wrap gap-4"><a href="privacy-policy.html">Privacy Policy</a><span aria-hidden="true">|</span><a href="terms.html">Terms &amp; Conditions</a><span aria-hidden="true">|</span><a href="project-udaan.html#transparency">Transparency</a></div>
+</div>
+</footer>
+<!--/FTR-->
+<button aria-label="Back to top" class="to-top">
+<i aria-hidden="true" class="h-5 w-5" data-lucide="arrow-up"></i>
+</button>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="js/social.js"></script>
+<script src="js/main.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/counters.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/udaan.js"></script>
+</body>
+</html>

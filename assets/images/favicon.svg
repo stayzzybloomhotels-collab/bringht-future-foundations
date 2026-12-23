@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -4 136 108"><rect x="-8" y="-4" width="136" height="108" rx="22" fill="#FFFFFF"/><defs>
+<radialGradient id="s" cx="50%" cy="60%" r="60%"><stop offset="0" stop-color="#FFE27A"/><stop offset="1" stop-color="#F5B50E"/></radialGradient>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1FA050"/><stop offset="1" stop-color="#0B5A2C"/></linearGradient>
+</defs>
+<g stroke="#F5B50E" stroke-width="3.2" stroke-linecap="round"><line x1="31.0" y1="46.2" x2="21.4" y2="43.6"/><line x1="34.0" y1="39.0" x2="25.4" y2="34.0"/><line x1="38.8" y1="32.8" x2="31.7" y2="25.7"/><line x1="45.0" y1="28.0" x2="40.0" y2="19.4"/><line x1="52.2" y1="25.0" x2="49.6" y2="15.4"/><line x1="60.0" y1="24.0" x2="60.0" y2="14.0"/><line x1="67.8" y1="25.0" x2="70.4" y2="15.4"/><line x1="75.0" y1="28.0" x2="80.0" y2="19.4"/><line x1="81.2" y1="32.8" x2="88.3" y2="25.7"/><line x1="86.0" y1="39.0" x2="94.6" y2="34.0"/><line x1="89.0" y1="46.2" x2="98.6" y2="43.6"/></g>
+<circle cx="60" cy="54" r="25" fill="url(#s)"/>
+<circle cx="36" cy="44" r="5.6" fill="#1B8E4B"/><path d="M26 48 L32 55 M46 48 L40 55" stroke="#1B8E4B" stroke-width="3.4" stroke-linecap="round" fill="none"/><path d="M31 53 h10 q1 0 1 1 v16 h-12 v-16 q0-1 1-1z" fill="#1B8E4B"/><circle cx="84" cy="44" r="5.6" fill="#2B7BC4"/><path d="M74 48 L80 55 M94 48 L88 55" stroke="#2B7BC4" stroke-width="3.4" stroke-linecap="round" fill="none"/><path d="M79 53 h10 q1 0 1 1 v16 h-12 v-16 q0-1 1-1z" fill="#2B7BC4"/><circle cx="60" cy="34" r="5.6" fill="#0F5C33"/><path d="M50 38 L56 45 M70 38 L64 45" stroke="#0F5C33" stroke-width="3.4" stroke-linecap="round" fill="none"/><path d="M55 43 h10 q1 0 1 1 v16 h-12 v-16 q0-1 1-1z" fill="#0F5C33"/>
+<path d="M8 64 C26 58 46 60 60 68 C74 60 94 58 112 64 V90 C94 84 74 86 60 96 C46 86 26 84 8 90 Z" fill="url(#b)"/>
+<path d="M13 66 C29 62 47 64 58 71 V90 C47 84 29 82 13 87 Z" fill="#F7FCF8"/>
+<path d="M107 66 C91 62 73 64 62 71 V90 C73 84 91 82 107 87 Z" fill="#F7FCF8"/>
+<path d="M19 71 C31 68 43 70 53 75 M19 77 C31 74 43 76 53 81 M101 71 C89 68 77 70 67 75 M101 77 C89 74 77 76 67 81" stroke="#9CC9AC" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>
